@@ -74,7 +74,7 @@
 
 ## Countries
 
-| Id      | Name                               | Parent ID |
+| ID      | Name                               | Parent ID |
 |---------|------------------------------------|-----------|
 | -100005 | Africa, The Middle East, and India |           |
 | -100002 | Latin America and The Caribbean    |           |
