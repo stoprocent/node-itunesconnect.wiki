@@ -1,4 +1,4 @@
-# List of available options for:
+**List of available options for:**
 1. [Categories](#categories)
 2. [Countries](#countries)
 
