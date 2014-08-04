@@ -1,3 +1,8 @@
+1. Categories
+2. Countries
+
+***
+
 ## Categories
 
 | ID    | Category Name     | Sub Category Name             |
