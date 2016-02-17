@@ -76,6 +76,7 @@
 | 13029 |                   | Travel & Regional             |
 | 13030 |                   | Women’s Interest              |
 | 6022  | Catalogs          |                               |
+| 6024  | Shopping          |                               |
 
 ## Countries
 
